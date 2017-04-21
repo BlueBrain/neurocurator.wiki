@@ -1,13 +1,12 @@
 The curator tool has been coded in Python 3 and its user interface was coded with QT. Figure 1 (below) shows the main window of this software.
 
-
-![](https://ibb.co/bNgp5k)
+![](https://s23.postimg.org/nzq3tsnu3/fig1.png)
 
 **Figure 1\. Main interface of the Curator.**
 
 The left panel of this interface provides a view on the Zotero database in use. This database can be setup though the preference dialog which is automatically opened when the program is first ran but can also be brought up through the menu (Edit->Preference).
 
-![](https://ibb.co/kj0hQk)
+![](https://s23.postimg.org/v1o1fzrfv/fig2.png)
 
 **Figure 2\. Preference dialog.**
 
@@ -15,7 +14,7 @@ Values shown in this dialog are those proposed by default. They allow to connect
 
 On the Zotero view shown in Figure 1, gray entries are those which have been associated with a PDF; white entries have not been associated yet. Clicking on a white entry will bring up the dialog shown in Figure 3 which allows selecting a PDF file. If no PDF file are available on the local file system, the user can click on the "Follow DOI to the publication website" which opens a new window in the default browser and load the web page associated with this paper (according to the DOI lookup services offered by [https://dx.doi.org/](https://dx.doi.org/)). The PDF can be downloaded from there (if the paper is open-access or the user proxy provides a paid access) so that the PDF can be linked with the selected Zotero entry. This button is available only when a DOI is attached to the corresponding publication. Papers with no DOI but with a Pubmed ID can also be added to the database. However, publications no associated with a DOI nor a Pubmed ID cannot, for now, be added.
 
-![](https://ibb.co/iCF5d5)
+![](https://s23.postimg.org/m5d9c20tn/fig3.png)
 
 **Figure 3\. Dialog displayed when selecting a paper which has not been associated with a PDF in the Zotero view (i.e., selecting a while row).**
 
@@ -39,7 +38,7 @@ b) Suggested tag list: This box contains 10 suggestions of tags. It is populated
 
 c) The Neurolex tags tree: The hierarchy of Neurolex concepts can be browsed using these trees. Those reproduce the architecture that can be browsed in [the hierarchies published here](http://neurolex.org/wiki/Main_Page). These do not necessarily cover all the Neurolex terms (some of them being available in the tables [listed on the same page](http://neurolex.org/wiki/Main_Page), which has not been added to this tree widget; those missing terms are nevertheless available through the combobox described in a) ).
 
-![](https://ibb.co/dSXkd5)
+![](https://s23.postimg.org/h5ft43v6z/fig4.png)
 
 **Figure 4\. Interface for managing tags.**
 
@@ -47,6 +46,6 @@ Tags can be removed from the list of selected tags by clicking on them. However,
 
 The tab for specifying parameters (see Figure 5) is useful to specify explicitly the numerical value of a modeling parameter given in the annotation. These parameter values can then be selected for modeling a network through the [MetaModeler](/project/spaces/display/~oreilly/The+MetaModeler+project).
 
-![](https://ibb.co/mZQhQk)
+![](https://s23.postimg.org/pz6pl7i5n/fig5.png)
 
 **Figure 5\. Interface for specifying values of modeling parameters.**
