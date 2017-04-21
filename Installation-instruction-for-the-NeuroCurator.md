@@ -56,31 +56,6 @@
 
 </table>
 
-*   The metapub package is currently being ported to Python 3\. Pending the release of an official py3k compatible version, following supplementary steps are necessary (replace [SITE_PACKAGES_PATH] by the path of your site-packge folder, e.g.,
-
-    /Library/Frameworks/Python.framework/Versions/3.4/lib/python3.4/site-packages/ on my Mac OS setup) :
-
-<table class="wysiwyg-macro" data-macro-name="code" data-macro-id="136b3b66-b864-4ae1-a133-9f38ec2ec736" data-macro-parameters="language=bash" data-macro-schema-version="1" style="background-image: url(/project/spaces/plugins/servlet/confluence/placeholder/macro-heading?definition=e2NvZGU6bGFuZ3VhZ2U9YmFzaH0&amp;locale=en_GB&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
-
-<tbody>
-
-<tr>
-
-<td class="wysiwyg-macro-body">
-
-<pre>hg clone https://nthmost@bitbucket.org/metapub/metapub
-cd metapub
-sudo mv metapub [SITE_PACKAGES_PATH]
-sudo 2to3 -w [SITE_PACKAGES_PATH]/metapub
-sudo 2to3 -w [SITE_PACKAGES_PATH]/eutils</pre>
-
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
 
 *   On my Mac OS laptop, I also had to do the following step ([based on this stackoverflow post](http://stackoverflow.com/a/25671015/1825043)) :
 
@@ -115,7 +90,7 @@ These lines can be added at the end of your .bash_profile file (located in your 
 
 <td class="wysiwyg-macro-body">
 
-<pre>cd curator_app
+<pre>cd neurocurator
 python ./main.py</pre>
 
 </td>
