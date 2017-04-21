@@ -36,7 +36,7 @@
 
 </table>
 
-*   Get a copy of the Curator source code using GIT ( git clone https://github.com/BlueBrain/neurocurator.git )
+*   Get a copy of the Curator source code using GIT
 
 <table class="wysiwyg-macro" data-macro-name="code" data-macro-id="afd5243a-85fb-4dd4-a8cd-32377dfadb55" data-macro-parameters="language=bash" data-macro-schema-version="1" style="background-image: url(/project/spaces/plugins/servlet/confluence/placeholder/macro-heading?definition=e2NvZGU6bGFuZ3VhZ2U9YmFzaH0&amp;locale=en_GB&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
 
@@ -46,7 +46,7 @@
 
 <td class="wysiwyg-macro-body">
 
-<pre>git clone ssh://bbpcode.epfl.ch/project/proj55/curator_app</pre>
+<pre>git clone https://github.com/BlueBrain/neurocurator.git</pre>
 
 </td>
 
