@@ -26,7 +26,7 @@
 
 <td class="wysiwyg-macro-body">
 
-<pre>pip3 install --user PySide numpy parse metapub pyzotero GitPython SPARQLWrapper biopython beautifulsoup4 quantities wand</pre>
+<pre>pip3 install --user PySide numpy parse metapub pyzotero GitPython SPARQLWrapper biopython beautifulsoup4 quantities wand nat</pre>
 
 </td>
 
