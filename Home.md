@@ -1,9 +1,7 @@
 The NeuroCurator is a tool designed to help researchers curating scientific literature in a collaborative, reusable, and systematic way. This tool and the other related tools are introduced [in the following paper](http://journal.frontiersin.org/article/10.3389/fninf.2017.00027/full).
 
-*   [Definition of literature curation](/project/spaces/pages/viewpage.action?pageId=22362374)
-*   [Objectives for the NeuroCurator](/project/spaces/display/NRINF/Building+a+literature+curation+software+-+Objectives)
-*   [Installation](/project/spaces/display/NRINF/Installation+instruction+for+the+Curator)
-*   [Overview](/project/spaces/display/NRINF/Using+the+curator+-+Overview)
-*   [Limitations](/project/spaces/display/NRINF/Curator+-+Known+limitations)
-*   [Future improvements](/project/spaces/display/NRINF/Curator+-+Potential+future+improvements)
+*   [Definition of literature curation](https://github.com/BlueBrain/neurocurator/wiki/Literature-curation:--What-is-it-exactly%3F)
+*   [Objectives for the NeuroCurator](https://github.com/BlueBrain/neurocurator/wiki/Building-a-literature-curation-software---Objectives)
+*   [Installation](https://github.com/BlueBrain/neurocurator/wiki/Installation-instruction-for-the-NeuroCurator)
+*   [Overview](https://github.com/BlueBrain/neurocurator/wiki/Using-the-Neurocurator:-Overview)
 
