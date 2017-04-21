@@ -12,12 +12,11 @@
     *   pyzotero
     *   GitPython
     *   SPARQLWrapper
-
     *   biopython
     *   beautifulsoup4
-
     *   quantities
     *   wand
+    *   nat
 
 <table class="wysiwyg-macro" data-macro-name="code" data-macro-id="a32c71a9-a85d-47da-be48-eaf9020cc1e0" data-macro-parameters="language=bash" data-macro-schema-version="1" style="background-image: url(/project/spaces/plugins/servlet/confluence/placeholder/macro-heading?definition=e2NvZGU6bGFuZ3VhZ2U9YmFzaH0&amp;locale=en_GB&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
 
