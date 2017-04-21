@@ -1,4 +1,4 @@
-The curator is a tool designed to help researchers curating scientific literature in a collaborative, reusable, and systematic way.
+The NeuroCurator is a tool designed to help researchers curating scientific literature in a collaborative, reusable, and systematic way. This tool and the other related tools are introduced [in the following paper](http://journal.frontiersin.org/article/10.3389/fninf.2017.00027/full).
 
 *   [Definition of literature curation](/project/spaces/pages/viewpage.action?pageId=22362374)
 *   [Objectives for the NeuroCurator](/project/spaces/display/NRINF/Building+a+literature+curation+software+-+Objectives)
