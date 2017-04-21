@@ -1,4 +1,4 @@
-The curator tool has been coded in Python 3 and its user interface was coded with QT. Figure 1 (below) shows the main window of this software.
+The NeuroCurator has been coded in Python 3 and its user interface was coded with QT. Figure 1 (below) shows the main window of this software.
 
 ![](https://s23.postimg.org/nzq3tsnu3/fig1.png)
 
