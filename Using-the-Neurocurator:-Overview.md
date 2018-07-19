@@ -42,7 +42,7 @@ c) The Neurolex tags tree: The hierarchy of Neurolex concepts can be browsed usi
 
 **Figure 4\. Interface for managing tags.**
 
-Tags can be removed from the list of selected tags by clicking on them. However, clicking while holding SHIFT will make them persistent for this paper (i.e., they will be entered by default on every new annotation for this paper). If there are already available annotations for this paper, the user will be asked if the persisted tag should be added to these annotations. This preference is saved locally (i.e., it is not saved with the annotation files and it will not persist between different installation of the Curator). Persistent tags are identified by a light red coloration. Clicking on a persistent tag while holding SHIFT will remove its persistence.
+Tags can be removed from the list of selected tags by clicking on them. However, clicking while holding SHIFT will make them persistent for this paper (i.e., they will be entered by default on every new annotation for this paper). If there are already available annotations for this paper, the user will be asked if the persisted tag should be added to these annotations. This preference is saved locally (i.e., it is not saved with the annotation files and it will not persist between different installation of NeuroCurator). Persistent tags are identified by a light red coloration. Clicking on a persistent tag while holding SHIFT will remove its persistence.
 
 The tab for specifying parameters (see Figure 5) is useful to specify explicitly the numerical value of a modeling parameter given in the annotation. These parameter values can then be selected for modeling a network through the [MetaModeler](/project/spaces/display/~oreilly/The+MetaModeler+project).
 
